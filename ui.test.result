@@ -1,0 +1,26 @@
+[UI] Refreshing list. Filter: ''
+[DEBUG] get_recent called. Limit: 100, Search: None
+[DEBUG] get_recent found 0 rows
+[UI] Loaded 0 items
+[UI] ListBox actually has 1 children
+[DEBUG] add_item start. Content len: 14
+[DATABASE] Unpinned count: 1
+[DEBUG] add_item start. Content len: 14
+[DATABASE] Unpinned count: 2
+[UI] Refreshing list. Filter: ''
+[DEBUG] get_recent called. Limit: 100, Search: None
+[DEBUG] get_recent found 2 rows
+[UI] Loaded 2 items
+[UI] Appending row 0: ID=872425af Content='UI Test Item 2...'
+[UI] Appending row 1: ID=72157f9e Content='UI Test Item 1...'
+[UI] ListBox actually has 2 children
+[DEBUG] add_item start. Content len: 5
+[DATABASE] Unpinned count: 1
+[DEBUG] add_item start. Content len: 6
+[DATABASE] Unpinned count: 2
+[UI] Refreshing list. Filter: 'App'
+[DEBUG] get_recent called. Limit: 100, Search: App
+[DEBUG] get_recent found 1 rows
+[UI] Loaded 1 items
+[UI] Appending row 0: ID=7e7c6aee Content='Apple...'
+[UI] ListBox actually has 1 children
